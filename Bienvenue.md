@@ -1,0 +1,10 @@
+# Bienvenue sur le wiki du site la DINSIC
+
+Le site de la DINSIC permet de mettre en avant les actions, les actualités, les communiqués de presse et les évènements de la DINSIC.
+
+***
+
+Grâce à ce wiki, vous serai capable de :
+1. Ajouter du contenu via l'interface siteleaf
+2. Installer un poste de travail dévoloppeur
+3. Installer un nouveau serveur pour le site
