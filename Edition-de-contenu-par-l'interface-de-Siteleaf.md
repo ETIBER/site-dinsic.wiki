@@ -1,0 +1,1 @@
+Le site de la DINSIC est construit par un moteur de blog appelé [jekyll](https://jekyllrb.com/). Ce moteur de blog construit le site à partir de fichiers écrit dans un langage d'édition: le Markdown. Le site de la DINSIC utilise une variation du Marckdown appellé [Kramdown](https://kramdown.gettalong.org/index.html)
