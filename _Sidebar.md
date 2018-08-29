@@ -1,4 +1,4 @@
-# Menu du Wiki
+## Menu du Wiki
 
-## [Gestion du contenu](https://github.com/MatthiasFeraga/site-dinsic/wiki/Edition-de-contenu-par-l'interface-de-Siteleaf)
-## [Installation d'un poste](https://github.com/MatthiasFeraga/site-dinsic/wiki/Edition-de-contenu-par-l'interface-de-Siteleaf)
+### [Gestion du contenu](https://github.com/MatthiasFeraga/site-dinsic/wiki/Edition-de-contenu-par-l'interface-de-Siteleaf)
+### [Installation d'un poste](https://github.com/MatthiasFeraga/site-dinsic/wiki/Installer-le-poste-de-travail-d'un-d%C3%A9veloppeur)
