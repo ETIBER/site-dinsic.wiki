@@ -61,7 +61,7 @@ Qui donne le résultat suivant
 
 Les images fonctionne comme les lien à la différence que l'on ajoute devant un point d'exclamation.
 
-    ![Texte alternatif][Lien vers l'image]
+    ![Texte alternatif](Lien vers l'image)
 
 L'image aura été téléchargé dans le site par avance
 
@@ -75,3 +75,7 @@ donne:
 *italique*
 
 **gras**
+
+## Les styles du site
+
+[Ils sont disponible ici](Les-styles-du-site)
