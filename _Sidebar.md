@@ -1,4 +1,4 @@
-## [Menu du Wiki](/)
+## [Menu du Wiki]()
 ### [Gestion du contenu](Edition-de-contenu-par-l'interface-de-Siteleaf)
 * [Organisation de Siteleaf](Edition-de-contenu-par-l'interface-de-Siteleaf#organisation-de-siteleaf)
 * [Le language d'écriture](Le-Kramdown)
