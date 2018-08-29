@@ -8,10 +8,10 @@ Dans siteleaf, il y a 4 catégories principales:
 
 ## La gestion du contenu
 
-Pour le site de la DINSIC, il y a deux type de contenus: les **pages** et les **collection*
+Pour le site de la DINSIC, il y a deux type de contenus: les **pages** et les **collection**
 
 Les **pages** sont les pages statiques du site comme par exemple la page d'accueil.
-Les **collections** sont les contenus qui se répètent. Il existe 4 colletions:
+Les **collections** sont constitué d'ensemble de documents du même type. Il existe 4 colletions:
 * Les actualités
 * Les communiqués de presses
 * Les évènements (cette collection n'est pas encore implémenté)
