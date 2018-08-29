@@ -1,5 +1,7 @@
 Le site de la DINSIC permet de mettre en avant les actions, les actualités, les communiqués de presse et les évènements de la DINSIC.
 
+*Ce wiki renvoie vers des documentations externes*
+
 ***
 
 Grâce à ce wiki, vous serai capable d' :
