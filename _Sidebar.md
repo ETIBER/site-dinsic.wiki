@@ -1,3 +1,4 @@
 # Menu du Wiki
 
 ## [Gestion du contenu](https://github.com/MatthiasFeraga/site-dinsic/wiki/Edition-de-contenu-par-l'interface-de-Siteleaf)
+## [Installation d'un poste](https://github.com/MatthiasFeraga/site-dinsic/wiki/Edition-de-contenu-par-l'interface-de-Siteleaf)
