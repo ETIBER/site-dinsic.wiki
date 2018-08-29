@@ -1,4 +1,4 @@
-## [Menu du Wiki](https://github.com/MatthiasFeraga/site-dinsic/wiki)
+## [Menu](https://github.com/MatthiasFeraga/site-dinsic/wiki)
 ### [Gestion du contenu](Edition-de-contenu-par-l'interface-de-Siteleaf)
 * [Organisation de Siteleaf](Organisation-de-Siteleaf)
 * [Organisation d'une page dans siteleaf]()
