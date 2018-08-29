@@ -5,8 +5,9 @@ Dans cette partie du wiki, nous allons apprendre à **ajouter**, **modifier** et
 ***
 
 1. [Organisation de Siteleaf](Organisation-de-Siteleaf)
-2. [Organisation d'une page dans siteleaf]()
+2. [L'édition de pages ou de documents](L'édition-de-pages-ou-de-documents)
 3. [Le language d'édition](Le-Kramdown)
+4. [Les styles uniques à la DINSIC]()
 
 
 
