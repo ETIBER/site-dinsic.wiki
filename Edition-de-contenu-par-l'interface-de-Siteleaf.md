@@ -4,7 +4,7 @@ Ce sont les fichiers de **contenus** qui sont modifiables via siteleaf. Ils sont
 ***
 
 # Organisation des fichiers de contenus
-Dans siteleaf, il y a 4 catégories principals:
+Dans siteleaf, il y a 4 catégories principales:
 1. **Content** , c'est la partie la plus importante où le contenu est édité;
 2. **Files** , c'est dans la partie upload que vous pouvez envoyer vos images vers le site;
 3. **Users** , section d'administration des différents utilisateurs;
