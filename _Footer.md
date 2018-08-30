@@ -1,3 +1,3 @@
 Le wiki du site de la DINSIC
 
-Pour toute question contacter [etbe@octo.com](mailto:etbe@octo.com). 
+Pour toute question contacter [dinsic@octo.com](mailto:etbe@octo.com). 
